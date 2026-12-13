@@ -1,0 +1,27 @@
+{
+  "fixed-track-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1716,
+    "volume_mm3": 19813.2579
+  },
+  "moving-stop-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1384,
+    "volume_mm3": 8876.3138
+  },
+  "pivot-pin.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 1124.0304
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

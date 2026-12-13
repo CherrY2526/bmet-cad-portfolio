@@ -1,0 +1,34 @@
+{
+  "bench-root.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 2132,
+    "volume_mm3": 10887.1553
+  },
+  "proximal-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1276,
+    "volume_mm3": 3729.5893
+  },
+  "distal-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 852,
+    "volume_mm3": 2830.6088
+  },
+  "pivot-pin.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 460.9188
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

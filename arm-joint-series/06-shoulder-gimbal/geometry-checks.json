@@ -1,0 +1,101 @@
+{
+  "parts": [
+    {
+      "part": "shoulder-base-yoke",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 62975.359,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 3588
+    },
+    {
+      "part": "shoulder-gimbal-ring",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 12579.129,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 2064
+    },
+    {
+      "part": "shoulder-pointer-link",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 9103.912,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 552
+    },
+    {
+      "part": "shoulder-pin-outer-left",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 445.124,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1004
+    },
+    {
+      "part": "shoulder-pin-outer-right",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 445.124,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1004
+    },
+    {
+      "part": "shoulder-pin-inner-front",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 445.124,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1004
+    },
+    {
+      "part": "shoulder-pin-inner-rear",
+      "step_reimport_valid": true,
+      "solid_volume_mm3": 445.124,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1004
+    }
+  ],
+  "static_poses": [
+    {
+      "about_base_x_deg": -20,
+      "about_local_y_deg": -20,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": -20,
+      "about_local_y_deg": 0,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": -20,
+      "about_local_y_deg": 20,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 0,
+      "about_local_y_deg": -20,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 0,
+      "about_local_y_deg": 0,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 0,
+      "about_local_y_deg": 20,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 20,
+      "about_local_y_deg": -20,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 20,
+      "about_local_y_deg": 0,
+      "max_overlap_mm3": 0.0
+    },
+    {
+      "about_base_x_deg": 20,
+      "about_local_y_deg": 20,
+      "max_overlap_mm3": 0.0
+    }
+  ],
+  "note": "Discrete ideal CAD poses only; no continuous sweep or physical testing."
+}

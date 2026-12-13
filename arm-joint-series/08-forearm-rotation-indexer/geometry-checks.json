@@ -1,0 +1,75 @@
+{
+  "units": "mm",
+  "note": "Digital CAD checks only; no fabrication, fit trial, load test or clinical validation.",
+  "parts": {
+    "indexer-stand": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 2788,
+      "nominal_xyz": [
+        120.0,
+        74.0,
+        57.001
+      ],
+      "volume_mm3": 142506.945
+    },
+    "indexer-rotor": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 2728,
+      "nominal_xyz": [
+        110.009,
+        56.015,
+        56.022
+      ],
+      "volume_mm3": 29341.973
+    },
+    "indexer-pin": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 772,
+      "nominal_xyz": [
+        26.004,
+        10.003,
+        10.004
+      ],
+      "volume_mm3": 805.033
+    }
+  },
+  "assembly_interference_mm3": 0,
+  "pin_removed_no_stand_interference_at_sample_angles_degrees": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345
+  ],
+  "pin_inserted_no_interference_at_index_angles_degrees": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "nominal_shaft_diametral_clearance_mm": 0.6,
+  "nominal_pin_diametral_clearance_mm": 0.6,
+  "nominal_stand_to_disk_axial_gap_mm": 2.0
+}

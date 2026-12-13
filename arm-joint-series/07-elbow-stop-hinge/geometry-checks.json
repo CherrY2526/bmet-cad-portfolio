@@ -1,0 +1,30 @@
+{
+  "parts": {
+    "fixed-track-link": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 19813.258,
+      "stl_closed_consistent_triangle_count": 1716
+    },
+    "moving-stop-link": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 8876.314,
+      "stl_closed_consistent_triangle_count": 1384
+    },
+    "pivot-pin": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 1124.03,
+      "stl_closed_consistent_triangle_count": 836
+    }
+  },
+  "nominal_pose_checks_fixed_vs_moving_intersection_mm3": {
+    "-3": 12.9975007,
+    "0": 0.0,
+    "30": 0.0,
+    "50": 0.0,
+    "60": 0.0,
+    "90": 0.0,
+    "120": 0.0,
+    "123": 12.9975007
+  },
+  "scope": "Nominal geometry at discrete poses only. No fabrication, FEA, clinical or physical testing."
+}

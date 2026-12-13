@@ -1,0 +1,67 @@
+{
+  "parts": [
+    {
+      "part": "wrist-reference-base",
+      "envelope_mm": [
+        80.0,
+        84.0,
+        9.6
+      ],
+      "stl_triangles": 1140,
+      "solid_volume_mm3": 33610.794,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true
+    },
+    {
+      "part": "wrist-dummy-pointer",
+      "envelope_mm": [
+        42.208,
+        28.58,
+        4.0
+      ],
+      "stl_triangles": 916,
+      "solid_volume_mm3": 1809.666,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true
+    }
+  ],
+  "assembly_pose_checks": [
+    {
+      "angle_deg": -45,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": -30,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": -15,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": 0,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": 15,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": 30,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    },
+    {
+      "angle_deg": 45,
+      "solid_overlap_mm3": 0,
+      "tick_void_verified": true
+    }
+  ],
+  "pin_nominal_diametral_clearance_mm": 0.6,
+  "scope": "Digital shape checks only; no physical accuracy, retention or wear measurements."
+}

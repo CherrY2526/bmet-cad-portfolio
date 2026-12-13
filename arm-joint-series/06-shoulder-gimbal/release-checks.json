@@ -1,0 +1,55 @@
+{
+  "shoulder-base-yoke.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 3588,
+    "volume_mm3": 62975.3586
+  },
+  "shoulder-gimbal-ring.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 2064,
+    "volume_mm3": 12579.1293
+  },
+  "shoulder-pointer-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 552,
+    "volume_mm3": 9103.9116
+  },
+  "shoulder-pin-outer-left.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1004,
+    "volume_mm3": 445.1244
+  },
+  "shoulder-pin-outer-right.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1004,
+    "volume_mm3": 445.1244
+  },
+  "shoulder-pin-inner-front.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1004,
+    "volume_mm3": 445.1244
+  },
+  "shoulder-pin-inner-rear.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1004,
+    "volume_mm3": 445.1244
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

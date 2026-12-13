@@ -1,0 +1,27 @@
+{
+  "indexer-stand.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 2788,
+    "volume_mm3": 142506.9455
+  },
+  "indexer-rotor.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 2728,
+    "volume_mm3": 29341.9727
+  },
+  "indexer-pin.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 772,
+    "volume_mm3": 805.0331
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

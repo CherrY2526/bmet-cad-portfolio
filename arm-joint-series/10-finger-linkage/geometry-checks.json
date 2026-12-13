@@ -1,0 +1,54 @@
+{
+  "method": "Digital CAD checks only. Pairwise solid intersection tested at three static poses, not a swept clearance, friction, load, or fabrication test.",
+  "parts": {
+    "bench-root": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 10887.155,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 2132
+    },
+    "proximal-link": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 3729.589,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 1276
+    },
+    "distal-link": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2830.609,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 852
+    },
+    "pivot-pin": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 460.919,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 836
+    }
+  },
+  "pose_checks": [
+    {
+      "first_angle_deg": 0,
+      "second_relative_angle_deg": 0,
+      "max_intersection_mm3": 0
+    },
+    {
+      "first_angle_deg": 20,
+      "second_relative_angle_deg": 35,
+      "max_intersection_mm3": 0
+    },
+    {
+      "first_angle_deg": 50,
+      "second_relative_angle_deg": 40,
+      "max_intersection_mm3": 0
+    }
+  ]
+}

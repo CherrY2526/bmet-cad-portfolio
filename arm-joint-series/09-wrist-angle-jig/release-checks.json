@@ -1,0 +1,20 @@
+{
+  "wrist-reference-base.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1140,
+    "volume_mm3": 33610.7936
+  },
+  "wrist-dummy-pointer.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 916,
+    "volume_mm3": 1809.6663
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}
