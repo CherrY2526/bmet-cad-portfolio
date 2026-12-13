@@ -1,0 +1,14 @@
+[
+  {
+    "part": "tubing-bend-jig",
+    "envelope_mm": [
+      162.0,
+      76.0,
+      15.0
+    ],
+    "solid_volume_mm3": 77641.027,
+    "stl_triangles": 2812,
+    "step_reimport_valid": true,
+    "stl_closed_and_oriented": true
+  }
+]

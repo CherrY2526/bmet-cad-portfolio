@@ -1,0 +1,14 @@
+[
+  {
+    "part": "prosthetic-test-cradle",
+    "envelope_mm": [
+      100.0,
+      58.0,
+      32.0
+    ],
+    "solid_volume_mm3": 99581.062,
+    "stl_triangles": 2072,
+    "step_reimport_valid": true,
+    "stl_closed_and_oriented": true
+  }
+]

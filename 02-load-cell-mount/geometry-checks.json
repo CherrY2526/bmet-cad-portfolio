@@ -1,0 +1,14 @@
+[
+  {
+    "part": "load-cell-mount",
+    "envelope_mm": [
+      92.0,
+      40.0,
+      17.0
+    ],
+    "solid_volume_mm3": 26948.165,
+    "stl_triangles": 3076,
+    "step_reimport_valid": true,
+    "stl_closed_and_oriented": true
+  }
+]
