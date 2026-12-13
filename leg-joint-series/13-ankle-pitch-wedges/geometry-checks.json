@@ -1,0 +1,51 @@
+{
+  "units": "mm",
+  "note": "Digital CAD only; no fabricated parts, load tests, or clinical evaluation.",
+  "parts": {
+    "locator-base": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 460
+    },
+    "wedge-10deg": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 12
+    },
+    "dummy-plate": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 444
+    },
+    "wedge-00deg": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 12
+    },
+    "wedge-05deg": {
+      "STEP_valid_solids": 1,
+      "STL_watertight": true,
+      "STL_triangles": 12
+    }
+  },
+  "per_angle": {
+    "0": {
+      "measured_plane_angle_deg": -0.0,
+      "dummy_base_face_contact_area_mm2": 4992.2743,
+      "zero_solid_overlap": true,
+      "insert_seat_contact": true
+    },
+    "5": {
+      "measured_plane_angle_deg": 5.0,
+      "dummy_base_face_contact_area_mm2": 4992.2743,
+      "zero_solid_overlap": true,
+      "insert_seat_contact": true
+    },
+    "10": {
+      "measured_plane_angle_deg": 10.0,
+      "dummy_base_face_contact_area_mm2": 4992.2743,
+      "zero_solid_overlap": true,
+      "insert_seat_contact": true
+    }
+  }
+}

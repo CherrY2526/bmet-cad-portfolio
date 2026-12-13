@@ -1,0 +1,27 @@
+{
+  "locator-base.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 460,
+    "volume_mm3": 80443.4853
+  },
+  "wedge-10deg.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 12,
+    "volume_mm3": 142310.517
+  },
+  "dummy-plate.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 444,
+    "volume_mm3": 24961.3717
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

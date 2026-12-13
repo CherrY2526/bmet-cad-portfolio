@@ -1,6 +1,6 @@
 # BMET CAD Portfolio
 
-Ten CAD projects for biomedical engineering technology bench work, with dimensions in millimeters. These are educational CAD concepts, not validated medical devices, clinical tools, or load-rated parts.
+Fifteen CAD projects for biomedical engineering technology bench work, with dimensions in millimeters. These are educational CAD concepts, not validated medical devices, clinical tools, or load-rated parts.
 
 ## Original Bench CAD Projects (01–05)
 
@@ -34,6 +34,18 @@ Ten CAD projects for biomedical engineering technology bench work, with dimensio
 | [09 Wrist Angle Measurement Jig](arm-joint-series/09-wrist-angle-jig/) | [PDF](arm-joint-series/09-wrist-angle-jig/project-report.pdf) |
 | [10 Finger Linkage Demonstrator](arm-joint-series/10-finger-linkage/) | [PDF](arm-joint-series/10-finger-linkage/project-report.pdf) |
 
+## Leg Joint CAD Series (11–15)
+
+[Browse the leg-joint series](leg-joint-series/) for tabletop demonstrations inspired by the prosthetic-leg prototype.
+
+| Project | One-page report |
+|---|---|
+| [11 Hip Abduction Alignment Stand](leg-joint-series/11-hip-alignment-stand/) | [PDF](leg-joint-series/11-hip-alignment-stand/project-report.pdf) |
+| [12 Knee Tracking Demonstrator](leg-joint-series/12-knee-tracking-demo/) | [PDF](leg-joint-series/12-knee-tracking-demo/project-report.pdf) |
+| [13 Ankle Pitch Wedge Set](leg-joint-series/13-ankle-pitch-wedges/) | [PDF](leg-joint-series/13-ankle-pitch-wedges/project-report.pdf) |
+| [14 Heel-to-Toe Rocker Demonstrator](leg-joint-series/14-heel-toe-rocker/) | [PDF](leg-joint-series/14-heel-toe-rocker/project-report.pdf) |
+| [15 Pylon Offset Measurement Jig](leg-joint-series/15-pylon-offset-jig/) | [PDF](leg-joint-series/15-pylon-offset-jig/project-report.pdf) |
+
 ## Open or edit
 
 - **STEP:** Exact solid geometry (in millimeters). Open in SOLIDWORKS, Fusion, Inventor, or FreeCAD. An imported STEP body does not contain a native feature tree.
@@ -45,7 +57,7 @@ Ten CAD projects for biomedical engineering technology bench work, with dimensio
       python -m pip install -r requirements.txt
       python build.py
 
-The root build script rebuilds projects 01–05. For projects 06–10, see each arm-joint project README.
+The root build script rebuilds projects 01–05. For projects 06–15, see the README in each arm- or leg-joint project folder.
 
 On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`. The CAD is complete; physical fabrication and testing have not been performed. No proprietary component geometry or confidential device data is included.
 

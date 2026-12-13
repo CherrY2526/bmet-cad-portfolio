@@ -1,0 +1,69 @@
+{
+  "parts": [
+    {
+      "part": "rocker-test-track",
+      "envelope_mm": [
+        140.0,
+        86.0,
+        5.0
+      ],
+      "solid_volume_mm3": 60131.972,
+      "stl_triangles": 604,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true
+    },
+    {
+      "part": "r75-curved-rocker",
+      "envelope_mm": [
+        80.0,
+        26.0,
+        18.0
+      ],
+      "solid_volume_mm3": 29691.529,
+      "stl_triangles": 100,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true
+    },
+    {
+      "part": "flat-control-block",
+      "envelope_mm": [
+        80.0,
+        26.0,
+        18.0
+      ],
+      "solid_volume_mm3": 37440.0,
+      "stl_triangles": 12,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true
+    }
+  ],
+  "sagitta_mm": 11.557,
+  "pose_checks": [
+    {
+      "tilt_deg": -15,
+      "nominal_rolling_shift_mm": -19.635,
+      "track_penetration_mm3": 0
+    },
+    {
+      "tilt_deg": -10,
+      "nominal_rolling_shift_mm": -13.09,
+      "track_penetration_mm3": 0
+    },
+    {
+      "tilt_deg": 0,
+      "nominal_rolling_shift_mm": 0.0,
+      "track_penetration_mm3": 0
+    },
+    {
+      "tilt_deg": 10,
+      "nominal_rolling_shift_mm": 13.09,
+      "track_penetration_mm3": 0
+    },
+    {
+      "tilt_deg": 15,
+      "nominal_rolling_shift_mm": 19.635,
+      "track_penetration_mm3": 0
+    }
+  ],
+  "scope": "Ideal CAD geometry only; not a friction, force, wear, or gait test."
+}

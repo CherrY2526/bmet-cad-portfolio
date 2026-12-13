@@ -1,0 +1,27 @@
+{
+  "rocker-test-track.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 604,
+    "volume_mm3": 60131.9717
+  },
+  "r75-curved-rocker.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 100,
+    "volume_mm3": 29691.529
+  },
+  "flat-control-block.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 12,
+    "volume_mm3": 37440.0
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

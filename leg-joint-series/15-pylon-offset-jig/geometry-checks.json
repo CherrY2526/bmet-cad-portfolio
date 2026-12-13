@@ -1,0 +1,59 @@
+{
+  "method": "Digital CAD only. The two modeled solids were checked for volumetric intersection at all nine station positions; no surface friction, fabrication, calibration, or physical measurements were tested.",
+  "parts": {
+    "station-base": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 46483.647,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 1692
+    },
+    "dual-pointer-cursor": {
+      "step_valid": true,
+      "solid_count": 1,
+      "volume_mm3": 2187.031,
+      "stl_watertight": true,
+      "stl_winding_consistent": true,
+      "triangles": 52
+    }
+  },
+  "station_intersection_checks": [
+    {
+      "cursor_station_mm": -40,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": -30,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": -20,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": -10,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": 0,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": 10,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": 20,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": 30,
+      "intersection_mm3": 0
+    },
+    {
+      "cursor_station_mm": 40,
+      "intersection_mm3": 0
+    }
+  ]
+}

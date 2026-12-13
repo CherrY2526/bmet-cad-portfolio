@@ -1,0 +1,34 @@
+{
+  "hip-stand.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 5504,
+    "volume_mm3": 112914.0308
+  },
+  "hip-pointer.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 808,
+    "volume_mm3": 7695.7987
+  },
+  "hip-spacer.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1008,
+    "volume_mm3": 323.7097
+  },
+  "hip-pivot-pin.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1004,
+    "volume_mm3": 850.5862
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

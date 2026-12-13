@@ -1,0 +1,62 @@
+{
+  "pivot-base.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1276,
+    "volume_mm3": 12595.221
+  },
+  "input-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1276,
+    "volume_mm3": 2586.9469
+  },
+  "output-link.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1276,
+    "volume_mm3": 3006.9469
+  },
+  "trace-coupler.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 1992,
+    "volume_mm3": 4149.4525
+  },
+  "base-pin-a.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 491.9106
+  },
+  "base-pin-d.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 491.9106
+  },
+  "upper-pin-b.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 467.2805
+  },
+  "upper-pin-c.step": {
+    "step_valid": true,
+    "solid_count": 1,
+    "closed_stl": true,
+    "stl_triangles": 836,
+    "volume_mm3": 467.2805
+  },
+  "shown_pose": {
+    "overlap_mm3": [],
+    "method": "Pairwise STEP intersection for displayed pose only; not a physical validation."
+  }
+}

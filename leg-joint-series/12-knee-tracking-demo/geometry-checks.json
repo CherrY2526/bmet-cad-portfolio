@@ -1,0 +1,97 @@
+{
+  "parts": {
+    "pivot-base": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 12595.221,
+      "stl_closed_consistent_triangle_count": 1276
+    },
+    "input-link": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 2586.947,
+      "stl_closed_consistent_triangle_count": 1276
+    },
+    "output-link": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 3006.947,
+      "stl_closed_consistent_triangle_count": 1276
+    },
+    "trace-coupler": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 4149.453,
+      "stl_closed_consistent_triangle_count": 1992
+    },
+    "base-pin-a": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 491.911,
+      "stl_closed_consistent_triangle_count": 836
+    },
+    "base-pin-d": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 491.911,
+      "stl_closed_consistent_triangle_count": 836
+    },
+    "upper-pin-b": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 467.28,
+      "stl_closed_consistent_triangle_count": 836
+    },
+    "upper-pin-c": {
+      "step_reimport": "one valid solid",
+      "volume_mm3": 467.28,
+      "stl_closed_consistent_triangle_count": 836
+    }
+  },
+  "max_pairwise_nominal_intersection_mm3": {
+    "35": 0.0,
+    "45": 0.0,
+    "55": 0.0,
+    "63": 0.0,
+    "75": 0.0,
+    "85": 0.0,
+    "95": 0.0,
+    "105": 0.0
+  },
+  "trace_witness_from_A": {
+    "35": {
+      "x_mm": 40.5,
+      "y_mm": 37.741,
+      "radius_from_A_mm": 55.359
+    },
+    "45": {
+      "x_mm": 38.725,
+      "y_mm": 40.412,
+      "radius_from_A_mm": 55.971
+    },
+    "55": {
+      "x_mm": 35.869,
+      "y_mm": 42.657,
+      "radius_from_A_mm": 55.734
+    },
+    "63": {
+      "x_mm": 32.998,
+      "y_mm": 44.043,
+      "radius_from_A_mm": 55.033
+    },
+    "75": {
+      "x_mm": 27.999,
+      "y_mm": 45.281,
+      "radius_from_A_mm": 53.239
+    },
+    "85": {
+      "x_mm": 23.433,
+      "y_mm": 45.437,
+      "radius_from_A_mm": 51.124
+    },
+    "95": {
+      "x_mm": 18.716,
+      "y_mm": 44.726,
+      "radius_from_A_mm": 48.484
+    },
+    "105": {
+      "x_mm": 14.041,
+      "y_mm": 43.111,
+      "radius_from_A_mm": 45.34
+    }
+  },
+  "scope": "Nominal posed checks only; no continuous sweep, load, anatomical validation, or physical testing."
+}

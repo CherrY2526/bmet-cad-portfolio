@@ -1,0 +1,60 @@
+{
+  "parts": [
+    {
+      "part": "hip-stand",
+      "volume_mm3": 112914.031,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 5504
+    },
+    {
+      "part": "hip-pointer",
+      "volume_mm3": 7695.799,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 808
+    },
+    {
+      "part": "hip-spacer",
+      "volume_mm3": 323.71,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1008
+    },
+    {
+      "part": "hip-pivot-pin",
+      "volume_mm3": 850.586,
+      "step_reimport_valid": true,
+      "stl_closed_and_oriented": true,
+      "stl_triangles": 1004
+    }
+  ],
+  "nominal_mark_poses": [
+    {
+      "mark_deg": -30.0,
+      "max_overlap_mm3": 0,
+      "tip_to_mark_center_front_view_mm": 6.0
+    },
+    {
+      "mark_deg": -15.0,
+      "max_overlap_mm3": 0,
+      "tip_to_mark_center_front_view_mm": 6.0
+    },
+    {
+      "mark_deg": 0.0,
+      "max_overlap_mm3": 0,
+      "tip_to_mark_center_front_view_mm": 6.0
+    },
+    {
+      "mark_deg": 15.0,
+      "max_overlap_mm3": 0,
+      "tip_to_mark_center_front_view_mm": 6.0
+    },
+    {
+      "mark_deg": 30.0,
+      "max_overlap_mm3": 0,
+      "tip_to_mark_center_front_view_mm": 6.0
+    }
+  ],
+  "note": "Five discrete unloaded CAD poses; no physical, continuous motion or clinical test."
+}
