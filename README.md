@@ -1,6 +1,27 @@
-# BMET CAD Portfolio
+# BMET CAD & Python Portfolio
 
-Fifteen CAD projects for biomedical engineering technology bench work, with dimensions in millimeters. These are educational CAD concepts, not validated medical devices, clinical tools, or load-rated parts.
+Eighteen educational biomedical equipment technology projects: **15 CAD designs and 3 Python software prototypes**. The projects combine mechanical design, clinical engineering workflows, electrical fundamentals, and software development. CAD dimensions are in millimeters. These are educational concepts and prototypes, not validated medical devices, clinical tools, or load-rated parts.
+
+## Portfolio Directory
+
+| Collection | Projects | Focus |
+|---|---:|---|
+| [Python projects](python-projects/) | 3 | Maintenance planning, circuit arithmetic, and equipment management |
+| [Original Bench CAD Projects](#original-bench-cad-projects-0105) | 5 | Fixtures, mounts, and equipment accessories |
+| [Arm Joint CAD Series](arm-joint-series/) | 5 | Upper-limb joint demonstrations |
+| [Leg Joint CAD Series](leg-joint-series/) | 5 | Lower-limb joint demonstrations |
+
+## Python Projects
+
+[Browse the Python portfolio](python-projects/) or [view demonstration results](python-projects/DEMO.md).
+
+| Project | Level | One-page report |
+|---|---|---|
+| [01 Maintenance Tracker](python-projects/01_maintenance_tracker/) | Minor | [PDF](python-projects/01_maintenance_tracker/01_Maintenance_Tracker_Report.pdf) |
+| [02 Electrical Measurement Calculator](python-projects/02_electrical_calculator/) | Minor | [PDF](python-projects/02_electrical_calculator/02_Electrical_Calculator_Report.pdf) |
+| [03 Biomedical Equipment Management System](python-projects/03_equipment_manager/) | Complex | [PDF](python-projects/03_equipment_manager/03_Equipment_Management_System_Report.pdf) |
+
+The software prototypes use Python's standard library, including CSV, SQLite, and a local HTTP server. Each folder includes source code, a README, automated tests, and a PDF report. All 11 unit tests passed in the development workspace. These projects use fictional training data and are not for real clinical maintenance or electrical safety decisions.
 
 ## Original Bench CAD Projects (01–05)
 
