@@ -1,7 +1,0 @@
-asset_id,device,department,last_service,interval_days
-BM-101,Infusion pump,Med-Surg,2026-07-01,180
-BM-102,Patient monitor,ICU,2026-08-15,180
-BM-103,ECG recorder,Cardiology,2026-06-01,180
-BM-104,Portable suction unit,ED,2026-10-15,180
-BM-105,Ultrasound unit,Imaging,2026-01-20,365
-BM-106,Exam light,Outpatient,2026-12-01,90

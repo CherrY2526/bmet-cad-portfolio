@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-*.db
-*.db-*
-*.sqlite
-*.sqlite3
-maintenance_schedule.csv
-equipment_export.csv
